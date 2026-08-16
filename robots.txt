@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resources-7yczgb.3depositcasino.co.nz/sitemap.xml
